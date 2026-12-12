@@ -4,4 +4,4 @@ on: [workflow_dispatch, push, pull_request]
 
 jobs:
   helm-ci:
-    uses: Forsakringskassan/.github/.github/workflows/bundle-helm-ci.yaml@1c8b290ebd7bd260f75ccca9841cf9372221e231 # main
+    uses: Forsakringskassan/.github/.github/workflows/bundle-helm-ci.yaml@28e041c5b1e7332e63b70e96dff5600562549468 # main
